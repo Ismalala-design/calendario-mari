@@ -1,0 +1,7 @@
+CALENDARIO DE ADVIENTO
+
+1. Descomprime este .zip. Verás index.html y la carpeta media.
+2. Entra a app.netlify.com/drop y arrastra la CARPETA descomprimida completa (con index.html y media dentro).
+3. Copia el enlace que te da y envíalo.
+
+No muevas ni cambies los nombres de los archivos de la carpeta media.
